@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+}
+
+.box {
+    background: rgba(255, 255, 255, 0.9);
+    width: 400px;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    padding: 10px 25px;
+    background: #4ecca3;
+    color: blue;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: #4ecca3;
+}
+.wide {
+    width: 750px;
+}
+
+.section-title {
+    margin-top: 30px;
+    color: #2b2e4a;
+}
+
+/* NEET-Style Table */
+.neet-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.neet-table th {
+    background-color: #f0f4ff;
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #ccc;
+    width: 35%;
+}
+
+.neet-table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.neet-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+select {
+    padding: 6px;
+    width: 90%;
+}
